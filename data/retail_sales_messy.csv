@@ -1,0 +1,9 @@
+order_id,order_date,region,category,product,quantity,unit_price,cost_price,status
+ORD-2001,2026-10-11, north ,electronics,Wireless Mouse,5,29.99,12.00,completed
+ORD-2002,2026-10-11,South,Home & Kitchen,Coffee Grinder,,45.00,20.00,Completed
+ORD-2003,2026-10-12,East,Electronics,Gaming Mouse,-2,49.99,22.00,Completed
+ORD-2004,2026-10-12,West,Apparel,Track Pants,3,49.99,21.00,Cancelled
+ORD-2005,2026-10-13,,Office Supplies,Stapler Set,7,18.99,7.00,Completed
+ORD-2006,2026-10-13,South,Electronics,Tablet Stand,4,,15.00,Completed
+ORD-2007,2026-10-14,East,Home & Kitchen,Toaster Oven,2,89.00,46.00,Completed
+ORD-2008,2026-10-14,WEST,apparel,Cap,9,19.99,6.50,COMPLETED
