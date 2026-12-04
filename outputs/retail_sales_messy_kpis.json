@@ -1,0 +1,107 @@
+{
+  "cleaning_summary": {
+    "source_file": "data\\retail_sales_messy.csv",
+    "initial_rows": 8,
+    "cancelled_or_non_completed_removed": 1,
+    "invalid_numeric_rows_removed": 3,
+    "imputed_cost_rows": 0,
+    "final_valid_rows": 4
+  },
+  "overall_kpis": {
+    "total_orders": 4,
+    "total_units_sold": 23,
+    "total_revenue": 640.79,
+    "total_cost": 259.5,
+    "total_profit": 381.29,
+    "overall_margin_pct": 59.5,
+    "average_order_value": 160.2
+  },
+  "by_category": [
+    {
+      "category": "Apparel",
+      "orders": 1,
+      "units": 9,
+      "revenue": 179.91,
+      "profit": 121.41,
+      "margin_pct": 67.48
+    },
+    {
+      "category": "Home & Kitchen",
+      "orders": 1,
+      "units": 2,
+      "revenue": 178.0,
+      "profit": 86.0,
+      "margin_pct": 48.31
+    },
+    {
+      "category": "Electronics",
+      "orders": 1,
+      "units": 5,
+      "revenue": 149.95,
+      "profit": 89.95,
+      "margin_pct": 59.99
+    },
+    {
+      "category": "Office Supplies",
+      "orders": 1,
+      "units": 7,
+      "revenue": 132.93,
+      "profit": 83.93,
+      "margin_pct": 63.14
+    }
+  ],
+  "by_region": [
+    {
+      "region": "West",
+      "orders": 1,
+      "units": 9,
+      "revenue": 179.91,
+      "profit": 121.41,
+      "margin_pct": 67.48
+    },
+    {
+      "region": "East",
+      "orders": 1,
+      "units": 2,
+      "revenue": 178.0,
+      "profit": 86.0,
+      "margin_pct": 48.31
+    },
+    {
+      "region": "North",
+      "orders": 1,
+      "units": 5,
+      "revenue": 149.95,
+      "profit": 89.95,
+      "margin_pct": 59.99
+    },
+    {
+      "region": "Unknown",
+      "orders": 1,
+      "units": 7,
+      "revenue": 132.93,
+      "profit": 83.93,
+      "margin_pct": 63.14
+    }
+  ],
+  "top_products": [
+    {
+      "product": "Cap",
+      "units": 9,
+      "revenue": 179.91,
+      "profit": 121.41
+    },
+    {
+      "product": "Toaster Oven",
+      "units": 2,
+      "revenue": 178.0,
+      "profit": 86.0
+    },
+    {
+      "product": "Wireless Mouse",
+      "units": 5,
+      "revenue": 149.95,
+      "profit": 89.95
+    }
+  ]
+}

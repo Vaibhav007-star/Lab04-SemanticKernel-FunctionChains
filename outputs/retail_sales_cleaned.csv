@@ -1,0 +1,20 @@
+order_id,order_date,region,category,product,quantity,unit_price,cost_price,status
+ORD-1001,2026-10-01,North,Electronics,Wireless Headphones,4,79.99,42.0,Completed
+ORD-1002,2026-10-01,South,Home & Kitchen,Espresso Maker,2,149.5,85.0,Completed
+ORD-1003,2026-10-02,East,Electronics,Mechanical Keyboard,3,119.0,62.0,Completed
+ORD-1004,2026-10-02,West,Apparel,Running Shoes,5,89.99,45.0,Completed
+ORD-1005,2026-10-03,North,Office Supplies,Ergonomic Chair,1,299.0,170.0,Completed
+ORD-1006,2026-10-03,South,Electronics,USB-C Hub,8,34.99,14.5,Completed
+ORD-1007,2026-10-04,East,Home & Kitchen,Air Fryer,3,109.0,58.0,Completed
+ORD-1009,2026-10-05,North,Electronics,4K Monitor,2,349.0,220.0,Completed
+ORD-1010,2026-10-05,East,Office Supplies,Standing Desk Mat,6,44.99,18.0,Completed
+ORD-1011,2026-10-06,South,Apparel,Cotton T-Shirt,10,24.99,9.5,Completed
+ORD-1012,2026-10-06,West,Electronics,Bluetooth Speaker,5,59.99,28.0,Completed
+ORD-1013,2026-10-07,North,Home & Kitchen,Blender Pro,2,95.0,48.0,Completed
+ORD-1014,2026-10-07,South,Office Supplies,LED Desk Lamp,4,39.99,16.0,Completed
+ORD-1015,2026-10-08,East,Electronics,Smartwatch,3,199.0,115.0,Completed
+ORD-1016,2026-10-08,West,Home & Kitchen,Non-Stick Pan Set,2,129.0,68.0,Completed
+ORD-1017,2026-10-09,North,Apparel,Winter Hoodie,4,54.99,23.0,Completed
+ORD-1018,2026-10-09,South,Electronics,Webcam HD,6,69.99,32.0,Completed
+ORD-1019,2026-10-10,East,Office Supplies,Notebook Pack,12,14.99,5.0,Completed
+ORD-1020,2026-10-10,West,Apparel,Sports Socks,15,12.99,4.2,Completed

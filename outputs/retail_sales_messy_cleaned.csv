@@ -1,0 +1,5 @@
+order_id,order_date,region,category,product,quantity,unit_price,cost_price,status
+ORD-2001,2026-10-11,North,Electronics,Wireless Mouse,5,29.99,12.0,Completed
+ORD-2005,2026-10-13,Unknown,Office Supplies,Stapler Set,7,18.99,7.0,Completed
+ORD-2007,2026-10-14,East,Home & Kitchen,Toaster Oven,2,89.0,46.0,Completed
+ORD-2008,2026-10-14,West,Apparel,Cap,9,19.99,6.5,Completed

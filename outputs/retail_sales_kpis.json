@@ -1,0 +1,107 @@
+{
+  "cleaning_summary": {
+    "source_file": "data\\retail_sales.csv",
+    "initial_rows": 20,
+    "cancelled_or_non_completed_removed": 1,
+    "invalid_numeric_rows_removed": 0,
+    "imputed_cost_rows": 0,
+    "final_valid_rows": 19
+  },
+  "overall_kpis": {
+    "total_orders": 19,
+    "total_units_sold": 97,
+    "total_revenue": 6069.21,
+    "total_cost": 3040.0,
+    "total_profit": 3029.21,
+    "overall_margin_pct": 49.91,
+    "average_order_value": 319.43
+  },
+  "by_category": [
+    {
+      "category": "Electronics",
+      "orders": 7,
+      "units": 31,
+      "revenue": 2971.77,
+      "profit": 1384.77,
+      "margin_pct": 46.6
+    },
+    {
+      "category": "Apparel",
+      "orders": 4,
+      "units": 34,
+      "revenue": 1114.66,
+      "profit": 639.66,
+      "margin_pct": 57.39
+    },
+    {
+      "category": "Home & Kitchen",
+      "orders": 4,
+      "units": 9,
+      "revenue": 1074.0,
+      "profit": 498.0,
+      "margin_pct": 46.37
+    },
+    {
+      "category": "Office Supplies",
+      "orders": 4,
+      "units": 23,
+      "revenue": 908.78,
+      "profit": 506.78,
+      "margin_pct": 55.76
+    }
+  ],
+  "by_region": [
+    {
+      "region": "East",
+      "orders": 5,
+      "units": 27,
+      "revenue": 1730.82,
+      "profit": 857.82,
+      "margin_pct": 49.56
+    },
+    {
+      "region": "North",
+      "orders": 5,
+      "units": 13,
+      "revenue": 1726.92,
+      "profit": 760.92,
+      "margin_pct": 44.06
+    },
+    {
+      "region": "South",
+      "orders": 5,
+      "units": 30,
+      "revenue": 1408.72,
+      "profit": 771.72,
+      "margin_pct": 54.78
+    },
+    {
+      "region": "West",
+      "orders": 4,
+      "units": 27,
+      "revenue": 1202.75,
+      "profit": 638.75,
+      "margin_pct": 53.11
+    }
+  ],
+  "top_products": [
+    {
+      "product": "4K Monitor",
+      "units": 2,
+      "revenue": 698.0,
+      "profit": 258.0
+    },
+    {
+      "product": "Smartwatch",
+      "units": 3,
+      "revenue": 597.0,
+      "profit": 252.0
+    },
+    {
+      "product": "Running Shoes",
+      "units": 5,
+      "revenue": 449.95,
+      "profit": 224.95
+    }
+  ]
+}
